@@ -16,6 +16,6 @@ Pitanja:
 14. Koja je razlika izmedju ispita i kviza (trajanje, bodovi i sl.)? 
 15. Da li tokom ispita ili kviza želite obavijesti studenta koliko je vremena preostalo do kraja?
 16. Želite li voditi neku statistiku vezanu za korisnike ove aplikacije? Ko joj moze pristupiti?
-17. Da li je potrebno da aplikacija ima mogucnost automatskog prekida ispita ili kviza nakon isteka vremena izrade?
+17. Da li je potrebno da aplikacija ima mogućnost automatskog prekida ispita ili kviza nakon isteka vremena izrade?
 
-Ukoliko je potrebno implementirati jos neke mogucnost a ja ih nisam navela, molim Vas da mi opisete u ovom dijelu.
+Ukoliko je potrebno implementirati jos neke mogućnosti, a ja ih nisam navela, molim Vas da mi opisete u ovom dijelu.
